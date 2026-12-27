@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050b19">
+<title>For Semya ✨</title>
+<style>
+:root{--ink:#f8eff6;--pink:#ffb9d5;--gold:#f8dca4;--night:#030817}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--night);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+body{overflow-x:hidden}
+button{font:inherit}
+#sky{position:fixed;inset:0;z-index:0;pointer-events:none;background:
+radial-gradient(ellipse at 50% 5%,#15284a 0%,#09152b 42%,#030817 100%)}
+#sky:before,#sky:after{content:"";position:absolute;inset:-20%;background-image:
+radial-gradient(1px 1px at 10% 20%,#fff 95%,transparent),
+radial-gradient(1.5px 1.5px at 30% 70%,#fff 95%,transparent),
+radial-gradient(2px 2px at 75% 35%,#fff 95%,transparent),
+radial-gradient(1px 1px at 90% 80%,#fff 95%,transparent);
+background-size:190px 190px,270px 270px,330px 330px,230px 230px;opacity:.55;animation:drift 90s linear infinite}
+#sky:after{opacity:.22;transform:scale(1.3);animation-duration:140s}
+@keyframes drift{to{transform:translate3d(45px,35px,0)}}
+.screen{position:relative;z-index:1;min-height:100svh;width:100%;display:none;align-items:center;justify-content:center;flex-direction:column;padding:28px 18px 42px;text-align:center}
+.screen.active{display:flex;animation:fadeIn 1.1s ease both}
+@keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.kicker{font:11px/1.5 Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#c5d2e7}
+h1{font-size:clamp(2.5rem,10vw,5.5rem);font-weight:400;line-height:1.06;color:#ffd5e5;text-shadow:0 0 16px #ff9fc177,0 0 44px #d36ba866;margin:16px 0}
+.script{font-style:italic;letter-spacing:.02em}
+.sub{color:#d4deed;font-size:clamp(1rem,3.8vw,1.2rem);line-height:1.7;max-width:560px}
+.primary{border:1px solid #f5c4db99;background:linear-gradient(135deg,#e99aba33,#ffffff0a);color:#ffeaf3;border-radius:999px;padding:13px 25px;letter-spacing:.06em;cursor:pointer;box-shadow:0 0 24px #ef91bb22;transition:.25s}
+.primary:hover{transform:translateY(-2px);box-shadow:0 0 30px #ef91bb55}
+.envelope-wrap{width:min(82vw,390px);aspect-ratio:1.28;position:relative;margin:34px auto 25px;filter:drop-shadow(0 22px 35px #0009);cursor:pointer;perspective:900px}
+.envelope{position:absolute;inset:0;border-radius:9px;background:linear-gradient(145deg,#d9c8c4,#8d6678 48%,#392d47);overflow:hidden;border:1px solid #ffe1e966}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49.5%,#f4d9d8aa 50%,transparent 50.7%),linear-gradient(148deg,transparent 49.5%,#f4d9d8aa 50%,transparent 50.7%)}
+.flap{position:absolute;inset:0 0 auto;height:65%;background:linear-gradient(145deg,#e7d5d2,#9d7587);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s ease;z-index:3;border-top:1px solid #fff8}
+.seal{position:absolute;z-index:4;left:50%;top:52%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffd5df,#b84f76 58%,#6c2749);box-shadow:0 5px 16px #27101f99,inset 0 0 0 2px #ffdbe277;color:#ffe9f0;font-size:29px;transition:opacity .4s,transform .7s}
+.envelope-label{position:absolute;z-index:2;left:0;right:0;bottom:17%;color:#fff0f4;font-style:italic;font-size:clamp(1.7rem,7vw,2.5rem);text-shadow:0 2px 6px #342031}
+.envelope.open .flap{transform:rotateX(180deg)}
+.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(1.8) rotate(30deg)}
+.shard{position:absolute;z-index:6;left:50%;top:52%;width:18px;height:25px;background:linear-gradient(135deg,#ffdce6,#a83d68);opacity:0;clip-path:polygon(50% 0,100% 35%,65% 100%,0 65%)}
+.envelope.open .shard{animation:shatter .8s ease-out forwards}
+.shard:nth-child(1){--x:-95px;--y:-65px}.shard:nth-child(2){--x:88px;--y:-82px;animation-delay:.03s}.shard:nth-child(3){--x:110px;--y:52px;animation-delay:.06s}.shard:nth-child(4){--x:-105px;--y:62px;animation-delay:.09s}.shard:nth-child(5){--x:10px;--y:-115px;animation-delay:.12s}
+@keyframes shatter{0%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(220deg) scale(.35)}}
+.letter{width:min(92vw,650px);padding:clamp(25px,6vw,48px) clamp(20px,6vw,54px);border:1px solid #f7c6dc66;border-radius:8px;background:linear-gradient(145deg,#f6e9e1,#e9d5d1);color:#342a35;box-shadow:0 20px 70px #0009;position:relative}
+.letter:before{content:"";position:absolute;inset:8px;border:1px solid #b88c9b66;pointer-events:none}
+.letter h2{font-weight:400;font-size:clamp(2rem,8vw,3.5rem);font-style:italic;color:#9a4f70;margin:0 0 22px}
+.letter p{font-size:clamp(1rem,3.8vw,1.2rem);line-height:1.85;margin:0 0 17px;min-height:1.5em}
+.letter .sign{color:#a34f73;font-style:italic;font-size:1.5rem;margin-top:22px}
+.typed{opacity:0;animation:appear .9s ease forwards}
+@keyframes appear{to{opacity:1}}
+.galaxy-title{font-size:clamp(2rem,7vw,3.5rem);font-style:italic;color:#ffd7e8;margin:0 0 8px}
+#galaxyCanvas{width:min(88vw,520px);height:min(88vw,520px);max-height:55svh;touch-action:none;cursor:grab;filter:drop-shadow(0 0 30px #9b70df55)}
+#galaxyCanvas:active{cursor:grabbing}
+.hint{font:11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#b8c8df;margin:0 0 22px}
+.photo{width:min(92vw,480px);max-height:70svh;object-fit:contain;border-radius:12px;border:1px solid #f7c4dc88;box-shadow:0 18px 70px #000b,0 0 32px #ed9bc233}
+.final-line{font-size:clamp(1.3rem,5vw,2rem);font-style:italic;color:#ffd5e7;text-shadow:0 0 18px #ff9ec277;margin:22px 0 0}
+.music{position:fixed;z-index:5;right:14px;top:14px;border:1px solid #f5c4db66;background:#09152bcc;color:#fceaf2;border-radius:99px;padding:9px 13px;font:12px Arial,sans-serif;backdrop-filter:blur(8px);cursor:pointer}
+.small-note{font:11px Arial,sans-serif;color:#9eafc8;margin-top:18px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<audio id="music" preload="auto" loop><source src="assets/birthday-instrumental.mp3" type="audio/mpeg"></audio>
+<button class="music" id="musicBtn" aria-label="Toggle music">♫ Music: off</button>
+
+<section class="screen active" id="welcome">
+  <div class="kicker">A little surprise under the stars</div>
+  <h1 class="script">For Semya ♡</h1>
+  <p class="sub">Someone has a little birthday surprise waiting for you.</p>
+  <button class="primary" id="begin">Open your surprise ✨</button>
+</section>
+
+<section class="screen" id="envelopeScreen">
+  <div class="kicker">A letter, sealed just for you</div>
+  <div class="envelope-wrap" id="envelopeWrap" role="button" tabindex="0" aria-label="Break the wax seal and open the letter">
+    <div class="envelope" id="envelope">
+      <div class="flap"></div><div class="envelope-label">For Semya</div>
+      <div class="seal">♡</div>
+      <i class="shard"></i><i class="shard"></i><i class="shard"></i><i class="shard"></i><i class="shard"></i>
+    </div>
+  </div>
+  <p class="sub" id="envelopeHint">Touch the seal to break it and open your letter.</p>
+</section>
+
+<section class="screen" id="letterScreen">
+  <article class="letter">
+    <h2>Happy Birthday! 🎂✨</h2>
+    <p class="typed" style="animation-delay:.5s">I wanted to send you a little something to make your day a bit more special.</p>
+    <p class="typed" style="animation-delay:3.1s">I hope this new year of your life brings you happiness, beautiful surprises, exciting adventures, and everything you've been wishing for.</p>
+    <p class="typed" style="animation-delay:7.2s">Keep smiling and enjoy your special day! 😊</p>
+  </article>
+  <button class="primary" id="toGalaxy" style="margin-top:28px">A little universe for you →</button>
+</section>
+
+<section class="screen" id="galaxyScreen">
+  <div class="kicker">A universe of kind wishes</div>
+  <h2 class="galaxy-title">For you, Semya ✨</h2>
+  <p class="hint">Touch and drag to turn the galaxy</p>
+  <canvas id="galaxyCanvas" aria-label="Interactive rotating galaxy made of glowing stars"></canvas>
+  <p class="sub">A little galaxy of stars, just for you.</p>
+  <button class="primary" id="toFinal">Follow the stars ✨</button>
+</section>
+
+<section class="screen" id="finalScreen">
+  <div class="kicker">May every journey bring you joy</div>
+  <h1 class="script" style="font-size:clamp(2.3rem,9vw,4rem)">Happy Birthday, Semya</h1>
+  <img class="photo" src="assets/night-flight.png" alt="A moonlit airplane journey above clouds and glowing city lights">
+  <p class="final-line">nchllh sna tsafer w dour el 3alem el kol ♡</p>
+  <p class="small-note">May your world be full of beautiful destinations.</p>
+  <button class="primary" id="replay" style="margin-top:24px">Replay the surprise ↻</button>
+</section>
+
+<script>
+const screens=[...document.querySelectorAll('.screen')];
+function show(id){screens.forEach(s=>s.classList.toggle('active',s.id===id));window.scrollTo({top:0,behavior:'smooth'});}
+const audio=document.getElementById('music'), musicBtn=document.getElementById('musicBtn');
+let musicOn=false;
+async function startMusic(){
+  try {
+    audio.volume = 0.85;
+    const playback = audio.play();
+    if (playback && typeof playback.then === 'function') await playback;
+    musicOn = true;
+    musicBtn.textContent = '♫ Music: on';
+  } catch (e) {
+    musicOn = false;
+    musicBtn.textContent = '♫ Tap to play music';
+    musicBtn.title = 'Tap here to start the birthday music';
+  }
+}
+musicBtn.addEventListener('click', async () => {
+  if (audio.paused) {
+    await startMusic();
+  } else {
+    audio.pause();
+    musicOn = false;
+    musicBtn.textContent = '♫ Music: off';
+  }
+});
+audio.addEventListener('ended', () => { musicBtn.textContent = '♫ Replay music'; });
+audio.addEventListener('error', () => {
+  musicOn = false;
+  musicBtn.textContent = '♫ Music unavailable';
+  musicBtn.title = 'The audio file could not be loaded. Please re-upload the full site folder.';
+});
+document.getElementById('begin').addEventListener('click',async()=>{await startMusic();show('envelopeScreen')});
+let opened=false;
+function openEnvelope(){if(opened)return;opened=true;document.getElementById('envelope').classList.add('open');document.getElementById('envelopeHint').textContent='The seal has broken… your letter is opening.';setTimeout(()=>show('letterScreen'),1250);}
+document.getElementById('envelopeWrap').addEventListener('click',openEnvelope);
+document.getElementById('envelopeWrap').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnvelope()}});
+document.getElementById('toGalaxy').addEventListener('click',()=>{show('galaxyScreen');drawGalaxy()});
+document.getElementById('toFinal').addEventListener('click',()=>{burst=true;drawGalaxy();setTimeout(()=>show('finalScreen'),850)});
+document.getElementById('replay').addEventListener('click',()=>{opened=false;document.getElementById('envelope').classList.remove('open');burst=false;show('welcome')});
+
+// Interactive word galaxy: a 3D point sphere that follows finger/mouse drag.
+const canvas=document.getElementById('galaxyCanvas'),ctx=canvas.getContext('2d');
+let points=[],rotY=0.35,rotX=-0.2,dragging=false,lastX=0,lastY=0,burst=false,raf=0;
+function resizeCanvas(){const r=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(r.width*dpr);canvas.height=Math.round(r.height*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);points=[];const n=260,golden=Math.PI*(3-Math.sqrt(5));for(let i=0;i<n;i++){let y=1-(i/(n-1))*2,r=Math.sqrt(1-y*y),a=golden*i;points.push({x:Math.cos(a)*r,y,z:Math.sin(a)*r,phase:Math.random()*6.28,size:.65+Math.random()*1.5})}}
+function drawGalaxy(){cancelAnimationFrame(raf);const w=canvas.clientWidth,h=canvas.clientHeight,cx=w/2,cy=h/2,R=Math.min(w,h)*.39;ctx.clearRect(0,0,w,h);
+const glow=ctx.createRadialGradient(cx,cy,2,cx,cy,R*1.35);glow.addColorStop(0,'#b98bff35');glow.addColorStop(.55,'#7457d522');glow.addColorStop(1,'#080d2600');ctx.fillStyle=glow;ctx.fillRect(0,0,w,h);
+let projected=[];
+for(const p of points){let x=p.x*Math.cos(rotY)-p.z*Math.sin(rotY),z=p.x*Math.sin(rotY)+p.z*Math.cos(rotY),y=p.y*Math.cos(rotX)-z*Math.sin(rotX);z=p.y*Math.sin(rotX)+z*Math.cos(rotX);const scale=2.2/(2.8-z);projected.push({x:cx+x*R*scale,y:cy+y*R*scale,z,phase:p.phase,size:p.size});}
+projected.sort((a,b)=>a.z-b.z);
+for(const p of projected){const twinkle=.55+.45*Math.sin(Date.now()*.002+p.phase);let alpha=(.25+((p.z+1)/2)*.75)*twinkle;ctx.globalAlpha=alpha;ctx.fillStyle=p.z>.35?'#fff5fb':p.z>-.25?'#d9ccff':'#91b7f2';const rad=p.size*(.75+((p.z+1)/2)*.7);ctx.beginPath();ctx.arc(p.x,p.y,rad,0,Math.PI*2);ctx.fill();if(p.size>1.65&&p.z>-.1){ctx.globalAlpha=alpha*.55;ctx.strokeStyle='#ffe7f4';ctx.lineWidth=.7;ctx.beginPath();ctx.moveTo(p.x-rad*3,p.y);ctx.lineTo(p.x+rad*3,p.y);ctx.moveTo(p.x,p.y-rad*3);ctx.lineTo(p.x,p.y+rad*3);ctx.stroke();}}
+ctx.globalAlpha=1;
+if(!dragging&&!burst){rotY+=.0028;rotX+=.0007;}
+if(burst){ctx.globalAlpha=.65;for(let i=0;i<35;i++){const a=i*.7+Date.now()*.001,r=R*(.3+(Date.now()%800)/800);ctx.fillStyle=i%2?'#ffd4e7':'#c8b4ff';ctx.beginPath();ctx.arc(cx+Math.cos(a)*r,cy+Math.sin(a)*r,1.5,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;}
+raf=requestAnimationFrame(drawGalaxy)}
+function setupPointer(){canvas.addEventListener('pointerdown',e=>{dragging=true;lastX=e.clientX;lastY=e.clientY;canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!dragging)return;rotY+=(e.clientX-lastX)*.008;rotX+=(e.clientY-lastY)*.008;lastX=e.clientX;lastY=e.clientY});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>canvas.addEventListener(ev,()=>dragging=false));}
+setupPointer();new ResizeObserver(resizeCanvas).observe(canvas);resizeCanvas();
+</script>
+</body>
+</html>
